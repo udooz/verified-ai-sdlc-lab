@@ -1,0 +1,3 @@
+# Dafny output: treat as generated code (no nullable analysis, no style rules)
+[Generated/**.cs]
+generated_code = true

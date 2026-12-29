@@ -1,0 +1,26 @@
+# --- Build output -------------------------------------------------------------
+bin/
+obj/
+dist/
+node_modules/
+TestResults/
+*.dtr
+
+# --- Editors, OS and local tooling --------------------------------------------
+.DS_Store
+.vscode/
+.idea/
+*.user
+*.suo
+.env
+.env.*
+# Local Claude Code preview configs (ports, test servers): personal, not part of the workshop
+.claude/
+# Runtime hooks written by the GitHub Copilot modernization extension
+.github/modernize/
+
+# --- Publication material, not workshop code ----------------------------------
+# The HTML slide deck (guide + walkthrough) and its screenshots are published separately.
+docs/guide/
+# Article companion page
+verified-ai-sdlc.html

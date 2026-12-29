@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Verified core. Generated/CheckoutCore.cs is produced by:
+      dotnet dafny translate cs spec/Checkout.dfy -o backend/Checkout.Verified/Generated/CheckoutCore.cs
+    Never edit it by hand: change spec/Checkout.dfy, re-verify, re-generate (scripts/build-core.sh).
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>14</LangVersion>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DafnyRuntime" Version="4.11.0" />
+  </ItemGroup>
+
+  <!-- Dafny emits code with unused variables and labels; silence those warnings only there. -->
+  <ItemGroup>
+    <Compile Update="Generated\**\*.cs">
+      <NoWarn>CS0162;CS0164;CS0168;CS0183;CS0219;CS0436;CS1717;CS1718;CS8600;CS8601;CS8602;CS8603;CS8604;CS8618;CS8625;CS8765;CS8981</NoWarn>
+    </Compile>
+  </ItemGroup>
+
+</Project>

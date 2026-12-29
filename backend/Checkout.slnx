@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Checkout.Api/Checkout.Api.csproj" />
+  <Project Path="Checkout.Tests/Checkout.Tests.csproj" />
+  <Project Path="Checkout.Verified/Checkout.Verified.csproj" />
+</Solution>
