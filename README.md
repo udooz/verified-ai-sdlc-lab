@@ -2,6 +2,9 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/udooz/verified-ai-sdlc-lab?style=social)](https://github.com/udooz/verified-ai-sdlc-lab/stargazers)
 [![Read the article](https://img.shields.io/badge/Sheik%20Axis-read%20the%20article-c69a49)](https://notes.sheikaxis.com/p/anthropics-rattle-explained-in-9)
+[![Open the workshop](https://img.shields.io/badge/workshop-open%20the%20guide-0B707A)](https://ai-verified-sdlc-lab.saxis.workers.dev)
+
+**Hosted workshop:** https://ai-verified-sdlc-lab.saxis.workers.dev, the guide and workshop slides in your browser, nothing to install.
 
 **Repository:** https://github.com/udooz/verified-ai-sdlc-lab · if this workshop helps you, please [★ star it on GitHub](https://github.com/udooz/verified-ai-sdlc-lab).
 
